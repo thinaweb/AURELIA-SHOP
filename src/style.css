@@ -1,0 +1,93 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FAF8F5;
+  color: #1C1917;
+  -webkit-font-smoothing: antialiased;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ផ្ទៃសមានតម្លាភាព ដូចជា bg-white/95, bg-white/90 */
+.dark [class*="bg-white/"] {
+  background-color: rgba(26, 22, 19, 0.92);
+}
+
+.dark header,
+.dark nav {
+  background-color: rgba(26, 22, 19, 0.95);
+  border-color: #3a342e;
+}
+
+/* input / ប្រអប់ស្វែងរក */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #1a1613;
+  border-color: #3a342e;
+  color: #e7e5e4;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #78716c;
+}
+
+/* ប៊ូតុង outline ដូចជា Curator */
+.dark button.border,
+.dark a.border {
+  border-color: #57504a;
+}
+
+.dark body,
+.dark .bg-cream,
+.dark .bg-\[\#FAF8F5\] {
+  background-color: #1a1613;
+  color: #e7e5e4;
+}
+
+.dark .bg-white { background-color: #231f1b; }
+
+.dark .border-stone-200,
+.dark .border-stone-300 { border-color: #3a342e; }
+
+.dark .text-stone-900,
+.dark .text-stone-800,
+.dark .text-stone-700 { color: #f5f5f4; }
+
+.dark .text-stone-600,
+.dark .text-stone-500 { color: #a8a29e; }
+
+.dark .hover\:bg-stone-100:hover { background-color: #2f2924; }
+
+/* ប្រអប់ដែលនៅតែត្រូវការពណ៌ត្រង់ៗ */
+.dark .bg-forest { background-color: #10201a; }
+.dark .form-input {
+  background: #1a1613;
+  border-color: #3a342e;
+  color: #e7e5e4;
+}
+
+/* ប៊ូតុងក្នុង header / nav (Curator, toggle...) */
+.dark header button,
+.dark header a.border,
+.dark nav button,
+.dark nav a.border {
+  background-color: transparent;
+  color: #e7e5e4;
+  border-color: #57504a;
+}
+
+.dark header button:hover,
+.dark nav button:hover {
+  background-color: #2f2924;
+}
+
+/* ផ្ទៃពណ៌ស្រាលផ្សេងទៀត */
+.dark .bg-stone-50,
+.dark .bg-stone-100 {
+  background-color: #2a2420;
+}
